@@ -95,11 +95,9 @@ Hello! I'm **Premnath M. Sonkusre**, a Computer Science and Engineering undergra
 
 ## 💼 Professional Experience
 
-### Python Developer Intern — Havet AI Pvt Ltd
+### Python Developer learning 
 
-📅 September 2026 – Present
-
-**Role:** AI/ML Engineering Intern
+**Role:** AI/ML Engineering learning myself
 
 **Technology Areas:**
 - Python
@@ -110,7 +108,7 @@ Hello! I'm **Premnath M. Sonkusre**, a Computer Science and Engineering undergra
 
 **Project Contribution:**
 
-- Working on **Aceint**, an online interview-taker web application.
+- Creating usefull projects that helps real world through programming.
 
 ---
 
